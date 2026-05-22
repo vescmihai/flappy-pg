@@ -12,6 +12,9 @@
 # Jugador 2 (rojo)  
 - W o Flecha Arriba = Saltar
 
+# Jugador 3 (verde)  
+- E o Flecha Derecha = Saltar
+
 # Globales
 - R = Reiniciar (en Game Over)
 - ESC = Salir del juego
@@ -59,3 +62,5 @@ mvn compile exec:exec "-DmainClass=com.graphics.AppFlappyBird"
    - Sistema de audio 
    - Reproduce sonido de salto, punto, gameover
 
+7. `BitmapFont.java`
+   - Fuente bitmap 5x7 pixeles
